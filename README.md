@@ -1,21 +1,18 @@
-# BUYJI Marketplace v2 — Frontend Demo
+# BUYJI
 
-This is a responsive single-file frontend prototype for the BUYJI marketplace.
+A starter multi-vendor shopping marketplace demo.
 
-## Included in this prototype
-- One marketplace with seller name shown on each product
-- Categories including साग
-- Customer, Seller, Admin and Delivery interface previews
-- Seller product submission with Admin approval workflow (demo)
-- Admin product stock / out-of-stock controls
-- Order list, status updates and customer cancellation (demo)
-- Delivery person list, area assignment and order assignment (demo)
-- Help Desk demo UI
+## Files
+- `index.html` — customer storefront, cart/checkout demo, seller product form, admin order dashboard
+- `manifest.json` — installable web app metadata
+- `sw.js` — basic offline cache
 
-## Important production limitation
-This is NOT a production e-commerce backend. Demo data is stored in the current browser's localStorage and is not shared across devices. The role selector is only a UI preview, not secure authentication. Do not use it to process real customer data or orders.
+## Publish with GitHub Pages
+1. Upload all three files to the root of your `BUYJI` repository.
+2. Open **Settings → Pages**.
+3. Under **Build and deployment**, select **Deploy from a branch**.
+4. Choose branch **main** and folder **/(root)**, then Save.
+5. Wait for the Pages URL to appear.
 
-Before launch, connect a secure backend and database, implement server-side role permissions, mobile OTP and email verification, password/session security, order/payment handling, notifications, audit logs, and backups. Never store admin passwords or OTP secrets in frontend JavaScript.
-
-## Install
-Replace the existing repository `index.html` with the supplied `index.html` after backing up the current version. GitHub Pages will publish the static demo once committed. Production authentication and shared order management require backend integration.
+## Important limitations
+This is a front-end prototype. Data is stored only in the current browser using localStorage. It does not yet provide real customer/seller accounts, shared product inventory, real order processing, secure admin access, payment gateway, notifications, or delivery tracking. Do not use it to collect real customer personal/payment data until a secure backend is implemented.
